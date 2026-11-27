@@ -3,13 +3,13 @@
 [![Oxylabs promo code](https://raw.githubusercontent.com/oxylabs/product-integrations/refs/heads/master/Affiliate-Universal-1090x275.png)](https://oxylabs.io/pages/gitoxy?utm_source=github&utm_medium=referral&utm_content=oxylabs-sdk-python&utm_campaign=banner&groupid=877)
 
 <a href="https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=oxylabs-sdk-python&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/🚀_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
-<a href="https://developers.oxylabs.io"><img src="https://img.shields.io/badge/📚_Documentation-4A90E2?style=for-the-badge" alt="Documentation"></a>
+<a href="https://developers.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=oxylabs-sdk-python&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/📚_Documentation-4A90E2?style=for-the-badge" alt="Documentation"></a>
 <a href="https://dashboard.oxylabs.io"><img src="https://img.shields.io/badge/📊_Dashboard-2EA44F?style=for-the-badge" alt="Dashboard"></a>
 <a href="https://discord.gg/Pds3gBmKMH"><img src="https://img.shields.io/badge/💬_Discord-5865F2?style=for-the-badge" alt="Discord"></a>
 <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/▶️_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
 
 This is a Python SDK for the [Oxylabs](https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=oxylabs-sdk-python&groupid=877)
-[Scraper APIs](https://developers.oxylabs.io/products/web-scraper-api#getting-started).
+[Scraper APIs](https://developers.oxylabs.io/products/web-scraper-api?utm_source=github&utm_medium=referral&utm_content=oxylabs-sdk-python&groupid=877#getting-started).
 
 This SDK helps integrate with Oxylabs’ all-in-one Web Scraper API. 
 It can help you retrieve data from e-commerce websites, search engines (SERP), 
@@ -86,7 +86,7 @@ different packages:
 - Push-Pull (Async) - `AsyncClient(username, password)`
 - Proxy Endpoint - `ProxyClient(username, password)`
 
-Learn more about integration methods [on the official documentation](https://developers.oxylabs.io/products/web-scraper-api/integration-methods)
+Learn more about integration methods [on the official documentation](https://developers.oxylabs.io/products/web-scraper-api/integration-methods?utm_source=github&utm_medium=referral&utm_content=oxylabs-sdk-python&groupid=877)
 and how this SDK uses them [here](#integration-methods-1).
 
 ### Sources
@@ -155,7 +155,7 @@ result = client.google.scrape_search("football")
 
 Each source has different accepted query parameters. For a detailed list of
 accepted parameters by each source you can head over to
-[Web Scraper API Documentation](https://developers.oxylabs.io/scraping-solutions/web-scraper-api).
+[Web Scraper API Documentation](https://developers.oxylabs.io/scraping-solutions/web-scraper-api?utm_source=github&utm_medium=referral&utm_content=oxylabs-sdk-python&groupid=877).
 
 By default, scrape functions will use default parameters. If you need to send
 specific query parameters, here is an example of how to do it:
@@ -200,7 +200,7 @@ result = client.google.scrape_search(
 ### Context Options for Google sources
 
 You can send in context options relevant to `google`, `amazon` and `universal`
-sources. Here are the [supported context values for google search](https://developers.oxylabs.io/api-targets/search-engines/google/search).
+sources. Here are the [supported context values for google search](https://developers.oxylabs.io/api-targets/search-engines/google/search?utm_source=github&utm_medium=referral&utm_content=oxylabs-sdk-python&groupid=877).
 Similarly you can find supported context values for other sources in the
 documentation.
 Here's an example for Google Search scraping:
@@ -227,7 +227,7 @@ result = client.google.scrape_search(
 
 ### Parse instructions
 
-SDK supports [custom parsing](https://developers.oxylabs.io/products/web-scraper-api/features/custom-parser) which lets
+SDK supports [custom parsing](https://developers.oxylabs.io/products/web-scraper-api/features/custom-parser?utm_source=github&utm_medium=referral&utm_content=oxylabs-sdk-python&groupid=877) which lets
 you define your own parsing and data processing logic that is executed on a raw scraping result.
 
 ```python
@@ -252,7 +252,7 @@ result = client.google.scrape_url(
 
 ### Browser instructions
 
-SDK allows you to define your own [browser instructions](https://developers.oxylabs.io/products/web-scraper-api/features/js-rendering-and-browser-control#browser-instructions)
+SDK allows you to define your own [browser instructions](https://developers.oxylabs.io/products/web-scraper-api/features/js-rendering-and-browser-control?utm_source=github&utm_medium=referral&utm_content=oxylabs-sdk-python&groupid=877#browser-instructions)
 that are executed when rendering JavaScript.
 
 ```python
@@ -285,7 +285,7 @@ result = client.universal.scrape_url(
 
 ### Dedicated parsers
 Oxylab's Web Scraper API has dedicated parsers for some sources. You can find a list of available
-dedicated parsers [here](https://developers.oxylabs.io/products/web-scraper-api/features/result-processing-and-storage/dedicated-parsers). If you want to use a dedicated parser to get structured data,
+dedicated parsers [here](https://developers.oxylabs.io/products/web-scraper-api/features/result-processing-and-storage/dedicated-parsers?utm_source=github&utm_medium=referral&utm_content=oxylabs-sdk-python&groupid=877). If you want to use a dedicated parser to get structured data,
 then add **parse=True** parameter when calling scrape method.
 
 Here is an example of using a dedicated parser:
@@ -375,7 +375,7 @@ web data from us.
 Since the parameters in this method are sent as headers there are only a few
 parameters which this integration method accepts. You can find those parameters
 at
-https://developers.oxylabs.io/products/web-scraper-api/integration-methods/proxy-endpoint.
+https://developers.oxylabs.io/products/web-scraper-api/integration-methods/proxy-endpoint?utm_source=github&utm_medium=referral&utm_content=oxylabs-sdk-python&groupid=877.
 
 The Proxy endpoint integration is very open-ended allowing many different use
 cases:
@@ -403,7 +403,7 @@ print(result.text)
 
 ## Additional Resources
 
-See the official [API Documentation](https://developers.oxylabs.io/) for
+See the official [API Documentation](https://developers.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=oxylabs-sdk-python&groupid=877) for
 details on each API's actual interface, which is implemented by this SDK.
 
 ## Contributing
