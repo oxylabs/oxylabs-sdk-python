@@ -104,7 +104,6 @@ These are the targets and methods available for scraping in the Python SDK:
 | **youtube**               | `scrape_search`, `scrape_search_max`, `scrape_metadata`, `scrape_channel`, `scrape_subtitles`, `scrape_transcript`, `scrape_video_trainability`, `scrape_autocomplete`, `scrape_download` (async only)
 | **tiktok**                | `scrape_shop_search`, `scrape_shop_product`, `scrape_shop_url`
 | **chatgpt**               | `scrape`
-| **perplexity**            | `scrape`
 | **kroger**                | `scrape_product`, `scrape_search`, `scrape_url`
 | **walmart**               | `scrape_search`, `scrape_product`, `scrape_url`
 | **bestbuy**               | `scrape_search`, `scrape_product`
