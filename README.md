@@ -8,6 +8,8 @@
 <a href="https://discord.gg/Pds3gBmKMH"><img src="https://img.shields.io/badge/💬_Discord-5865F2?style=for-the-badge" alt="Discord"></a>
 <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/▶️_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
 
+> **Before you start:** Web Scraper API is currently available to existing customers only — the documentation now lists it as *Web Scraper API (Classic)*. This SDK wraps Web Scraper API and is kept for customers who already use it. If you are new to Oxylabs, start with [Web API](https://oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=oxylabs-sdk-python&groupid=877) and the [Web API documentation](https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=oxylabs-sdk-python&groupid=877) instead.
+
 This is a Python SDK for the [Oxylabs](https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=oxylabs-sdk-python&groupid=877)
 [Scraper APIs](https://developers.oxylabs.io/products/web-scraper-api?utm_source=github&utm_medium=referral&utm_content=oxylabs-sdk-python&groupid=877#getting-started).
 
@@ -26,6 +28,27 @@ straightforward user interface for interacting with the Oxylabs API.
 errors, simplifying troubleshooting.
 - **Result Parsing**: streamlines the process of extracting relevant data from HTML results,
 allowing developers to focus on application logic.
+
+- [What is the Oxylabs Python SDK?](#what-is-the-oxylabs-python-sdk)
+- [Requirements](#requirements)
+- [Authentication](#authentication)
+- [Installation](#installation)
+- [Integration Methods](#integration-methods-2)
+- [Practical use cases](#practical-use-cases)
+- [Why choose Oxylabs?](#why-choose-oxylabs)
+- [FAQ](#faq)
+- [Additional Resources](#additional-resources)
+- [Contacts](#contacts)
+
+## What is the Oxylabs Python SDK?
+
+A Python wrapper around [Oxylabs Web Scraper API](https://developers.oxylabs.io/products/web-scraper-api?utm_source=github&utm_medium=referral&utm_content=oxylabs-sdk-python&groupid=877). Instead of hand-building JSON payloads
+and polling for results, you call typed methods: pick a source, pass a query or URL, and get the
+parsed result back.
+
+It covers all three ways of talking to the API — **Realtime** (send and wait), **Push-Pull** (submit
+and collect later) and the **Proxy Endpoint** (point an existing HTTP client at Oxylabs) — plus
+dedicated parsers for supported targets and custom parsing instructions for everything else.
 
 ## Requirements
 
@@ -50,8 +73,8 @@ mentioned [here](https://www.python.org/downloads/).
 ## Authentication
 
 You will need an Oxylabs API username and password which you can get by signing
-up at https://oxylabs.io./?utm_source=github&utm_medium=referral&utm_content=oxylabs-sdk-python&groupid=877 You can check things out at
-https://oxylabs.io/products/scraper-api.?utm_source=github&utm_medium=referral&utm_content=oxylabs-sdk-python&groupid=877
+up at [oxylabs.io](https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=oxylabs-sdk-python&groupid=877). You can check things out at
+[Web Scraper API](https://oxylabs.io/products/scraper-api?utm_source=github&utm_medium=referral&utm_content=oxylabs-sdk-python&groupid=877).
 
 To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
 
@@ -401,6 +424,59 @@ result = proxy.get("https://www.example.com")
 
 print(result.text)
 ```
+
+## Practical use cases
+
+| Use case | How the SDK fits |
+| --- | --- |
+| Search engine results at scale | A `google_search` source returns parsed SERP data without writing selectors |
+| E-commerce product and pricing data | Dedicated parsers return structured JSON for supported targets |
+| Collecting thousands of URLs | Push-Pull submits the batch and you collect results when they are ready |
+| Dropping Oxylabs into existing code | The Proxy Endpoint works with any HTTP client you already use |
+| Pages that need a browser | Browser instructions drive rendering, clicks and scrolls before capture |
+| Fields no parser covers | Custom parsing instructions describe the fields you want in the request itself |
+
+## Why choose Oxylabs?
+
+- **Access handled for you:** JavaScript rendering, proxy rotation and traffic challenges are the service's problem, not your code's.
+- **Less code to own:** request handling, retries and result parsing live in the SDK instead of your application.
+- **Built for scale:** the same infrastructure behind millions of daily requests, with a 195+ country proxy pool underneath.
+- **Open source, MIT licensed:** read it, fork it, or send a pull request.
+- **Pay for results, not attempts:** you are charged for successfully delivered results — see [pricing](https://oxylabs.io/products/scraper-api/web/pricing?utm_source=github&utm_medium=referral&utm_content=oxylabs-sdk-python&groupid=877).
+- **Support around the clock:** 24/7 support, trusted by 15,000+ clients globally.
+
+## FAQ
+
+### Which Oxylabs product does this SDK call?
+
+[Web Scraper API](https://developers.oxylabs.io/products/web-scraper-api?utm_source=github&utm_medium=referral&utm_content=oxylabs-sdk-python&groupid=877). The SDK wraps its Realtime, Push-Pull and Proxy Endpoint integration
+methods; it does not cover the Oxylabs Web API, which uses a Bearer API key and its own endpoints.
+
+### What credentials do I need?
+
+An Oxylabs Web Scraper API username and password, created in the
+[dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=oxylabs-sdk-python&groupid=877). They are the same credentials you would send with Basic authentication to the
+raw API.
+
+### When should I use Realtime instead of Push-Pull?
+
+Realtime holds the connection open and returns the result in the same response — simplest for a
+handful of URLs. Push-Pull submits the job and lets you collect it later, which is what you want for
+large batches or long-running jobs. Both are covered under [Integration Methods](#integration-methods-2).
+
+### Do I have to write my own parsers?
+
+Not for supported targets. Dedicated parsers return structured JSON directly, and custom parsing
+instructions let you describe the fields you want for anything else.
+
+### Where do I find every parameter?
+
+In the [Web Scraper API documentation](https://developers.oxylabs.io/products/web-scraper-api?utm_source=github&utm_medium=referral&utm_content=oxylabs-sdk-python&groupid=877). This README covers the SDK's own surface; the
+documentation is the reference for what each source and parameter accepts.
+
+## Contacts
+
+If you have questions or need support, reach out at [support@oxylabs.io](mailto:support@oxylabs.io), through live chat on the [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=oxylabs-sdk-python&groupid=877), or join our [Discord community](https://discord.gg/Pds3gBmKMH). You can also watch on [YouTube](https://www.youtube.com/@oxylabs) and follow Oxylabs on [GitHub](https://github.com/oxylabs). For enterprise inquiries, contact your dedicated account manager.
 
 ## Additional Resources
 
