@@ -11,18 +11,17 @@ def get_version(rel_path):
             raise RuntimeError("Unable to find version string.")
 
 
-long_description = """
-The official Python library for the Oxylabs Scraper APIs.
+def get_long_description(rel_path):
+    with open(rel_path, "r", encoding="utf-8") as file:
+        return file.read()
 
-Collect public data at scale with industry-leading web scraping solutions and the world's largest ethical proxy network.
-Documentation can be found at https://github.com/oxylabs/oxylabs-sdk-python.
-"""
 
 setup(
     name="oxylabs",
     version=get_version("src/oxylabs/_version.py"),
     description="Official Python library for Oxylabs Scraper APIs",
-    long_description=long_description,
+    long_description=get_long_description("README.md"),
+    long_description_content_type="text/markdown",
     url="https://oxylabs.io/",
     author="Oxylabs",
     author_email="support@oxylabs.io",
