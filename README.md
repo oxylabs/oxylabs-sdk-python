@@ -74,7 +74,7 @@ mentioned [here](https://www.python.org/downloads/).
 
 You will need an Oxylabs API username and password which you can get by signing
 up at [oxylabs.io](https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=oxylabs-sdk-python&groupid=877). You can check things out at
-[Web Scraper API](https://oxylabs.io/products/scraper-api?utm_source=github&utm_medium=referral&utm_content=oxylabs-sdk-python&groupid=877).
+[Web Scraper API](https://oxylabs.io/products/web-api/scrape?utm_source=github&utm_medium=referral&utm_content=oxylabs-sdk-python&groupid=877).
 
 To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
 
@@ -442,7 +442,7 @@ print(result.text)
 - **Less code to own:** request handling, retries and result parsing live in the SDK instead of your application.
 - **Built for scale:** the same infrastructure behind millions of daily requests, with a 195+ country proxy pool underneath.
 - **Open source, MIT licensed:** read it, fork it, or send a pull request.
-- **Pay for results, not attempts:** you are charged for successfully delivered results — see [pricing](https://oxylabs.io/products/scraper-api/web/pricing?utm_source=github&utm_medium=referral&utm_content=oxylabs-sdk-python&groupid=877).
+- **Pay for results, not attempts:** you are charged for successfully delivered results — see [pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=oxylabs-sdk-python&groupid=877).
 - **Support around the clock:** 24/7 support, trusted by 15,000+ clients globally.
 
 ## FAQ
