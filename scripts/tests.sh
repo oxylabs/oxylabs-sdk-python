@@ -37,8 +37,6 @@ python -m unittest tests.sources.tiktok.test_tiktok.TestTiktokShopUrlSync
 
 python -m unittest tests.sources.chatgpt.test_chatgpt.TestChatgptSync
 
-python -m unittest tests.sources.perplexity.test_perplexity.TestPerplexitySync
-
 python -m unittest tests.sources.youtube.test_youtube.TestYoutubeTranscriptSync
 python -m unittest tests.sources.youtube.test_youtube.TestYoutubeSearchSync
 python -m unittest tests.sources.youtube.test_youtube.TestYoutubeSearchMaxSync

@@ -34,7 +34,6 @@ from oxylabs.sources.etsy import Etsy, EtsyAsync
 from oxylabs.sources.google import Google, GoogleAsync
 from oxylabs.sources.google_shopping import GoogleShopping, GoogleShoppingAsync
 from oxylabs.sources.kroger import Kroger, KrogerAsync
-from oxylabs.sources.perplexity import Perplexity, PerplexityAsync
 from oxylabs.sources.asian.shein import Shein, SheinAsync
 from oxylabs.sources.north_american.staples import Staples, StaplesAsync
 from oxylabs.sources.north_american.walmart import Walmart, WalmartAsync
@@ -98,7 +97,6 @@ class RealtimeClient:
         self.petco = Petco(api)
         self.publix = Publix(api)
         self.target_store = TargetStore(api)
-        self.perplexity = Perplexity(api)
         self.shein = Shein(api)
         self.staples = Staples(api)
         self.tiktok = Tiktok(api)
@@ -155,7 +153,6 @@ class AsyncClient:
         self.petco = PetcoAsync(api)
         self.publix = PublixAsync(api)
         self.target_store = TargetStoreAsync(api)
-        self.perplexity = PerplexityAsync(api)
         self.shein = SheinAsync(api)
         self.staples = StaplesAsync(api)
         self.tiktok = TiktokAsync(api)

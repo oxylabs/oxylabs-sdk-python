@@ -153,7 +153,6 @@ AIRBNB_PRODUCT = "airbnb_product"
 ZILLOW_URL = "zillow"
 
 CHATGPT = "chatgpt"
-PERPLEXITY = "perplexity"
 
 TIKTOK_URL = "tiktok"
 TIKTOK_SHOP_SEARCH = "tiktok_shop_search"
